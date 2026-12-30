@@ -1,0 +1,22 @@
+
+# Flutter generated files
+mediscan_ai/.dart_tool/
+mediscan_ai/build/
+mediscan_ai/.flutter-plugins
+mediscan_ai/.flutter-plugins-dependencies
+
+# Python virtual environment
+mediscan_Ai_Backend/.venv/
+mediscan_Ai_Backend/venv/
+mediscan_Ai_Backend/__pycache__/
+mediscan_Ai_Backend/*.pyc
+
+# Environment and secrets
+.env
+mediscan_Ai_Backend/.env
+*.pem
+*.key
+
+# IDE files
+.vscode/
+.idea/

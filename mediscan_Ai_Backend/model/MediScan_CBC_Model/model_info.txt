@@ -1,0 +1,34 @@
+MediScan AI CBC Model
+=====================
+
+Keras Test Accuracy: 87.55%
+XGBoost Test Accuracy: 99.61%
+
+Number of Classes: 9
+
+Features:
+- WBC
+- LYMp
+- NEUTp
+- LYMn
+- NEUTn
+- RBC
+- HGB
+- HCT
+- MCV
+- MCH
+- MCHC
+- PLT
+- PDW
+- PCT
+
+Classes:
+0: Healthy
+1: Iron deficiency anemia
+2: Leukemia
+3: Leukemia with thrombocytopenia
+4: Macrocytic anemia
+5: Normocytic hypochromic anemia
+6: Normocytic normochromic anemia
+7: Other microcytic anemia
+8: Thrombocytopenia

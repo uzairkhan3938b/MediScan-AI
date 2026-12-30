@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "896125733239",
+    "project_id": "mediscanai-ff3bb",
+    "storage_bucket": "mediscanai-ff3bb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:896125733239:android:dc12ae43cbd964edfd7972",
+        "android_client_info": {
+          "package_name": "com.example.mediscan_ai"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "896125733239-adsfptr97lg96lhtbktuvt2rba3runl4.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.mediscan_ai",
+            "certificate_hash": "54590c2e0d5816785cee4c96f018f9609b171430"
+          }
+        },
+        {
+          "client_id": "896125733239-vpf9f7t23dr18q78afq5bhcthepp3rnf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB8TlBwtgtQhqCoKxyrAcxOjwSCQd2AAk4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "896125733239-vpf9f7t23dr18q78afq5bhcthepp3rnf.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "896125733239-3f13msdqcj2rurln0gdcq2roa08jrtc5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.mediscanAi"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
